@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hebdeganter.github.io/home-ssl-mahjong-com-2/sitemap.xml

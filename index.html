@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>故事从一局开始 · 麻将胡了</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #f7f5f1;
+            font-family: "Noto Serif SC", "Source Han Serif SC", "Georgia", "Times New Roman", serif;
+            color: #2c2b28;
+            line-height: 1.7;
+            padding: 0 1.5rem 4rem;
+        }
+
+        .page {
+            max-width: 640px;
+            margin: 0 auto;
+            padding-top: 3.5rem;
+        }
+
+        /* hero 开场 */
+        .hero {
+            margin-bottom: 2.8rem;
+        }
+
+        .hero .overline {
+            font-family: "Inter", "Helvetica Neue", sans-serif;
+            font-size: 0.7rem;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #9a9083;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero h1 {
+            font-size: 2.2rem;
+            font-weight: 500;
+            letter-spacing: -0.02em;
+            color: #1f1e1b;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        .hero p {
+            font-size: 1.05rem;
+            color: #4d4943;
+            max-width: 90%;
+        }
+
+        /* 承接段落 */
+        .intro {
+            margin-bottom: 2.8rem;
+            border-left: 2px solid #d6cdc1;
+            padding-left: 1.25rem;
+        }
+
+        .intro p {
+            margin-bottom: 1.2rem;
+            font-size: 1rem;
+        }
+
+        .intro p:last-child {
+            margin-bottom: 0;
+        }
+
+        .intro strong {
+            font-weight: 600;
+            color: #2c2b28;
+        }
+
+        /* 特色列表 */
+        .features {
+            margin-bottom: 3rem;
+        }
+
+        .features h2 {
+            font-size: 1.15rem;
+            font-weight: 500;
+            letter-spacing: 0.03em;
+            color: #3d3a35;
+            margin-bottom: 1.2rem;
+            border-bottom: 1px solid #e2dbd1;
+            padding-bottom: 0.4rem;
+        }
+
+        .features ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .features li {
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            margin-bottom: 1.2rem;
+            font-size: 0.98rem;
+        }
+
+        .features li span.marker {
+            display: inline-block;
+            width: 0.5rem;
+            height: 0.5rem;
+            background: #b8aa98;
+            border-radius: 50%;
+            margin-top: 0.55rem;
+            flex-shrink: 0;
+        }
+
+        .features li strong {
+            font-weight: 600;
+            color: #3d3a35;
+        }
+
+        /* 温和结尾段落 */
+        .closing {
+            margin-top: 2rem;
+            padding-top: 1.8rem;
+            border-top: 1px solid #e2dbd1;
+            font-size: 0.95rem;
+            color: #5b564e;
+        }
+
+        .closing p {
+            margin-bottom: 1rem;
+        }
+
+        .closing .link-sentence {
+            background: #efebe6;
+            padding: 0.9rem 1.2rem;
+            border-radius: 12px;
+            font-size: 0.98rem;
+            margin-top: 1.2rem;
+        }
+
+        .closing a {
+            color: #3a5a3f;
+            text-decoration: none;
+            border-bottom: 1px solid #b9cbb4;
+            transition: border-color 0.15s, color 0.15s;
+        }
+
+        .closing a:hover {
+            color: #1f3a24;
+            border-color: #1f3a24;
+        }
+
+        /* 小字 footnote */
+        .footnote {
+            margin-top: 3rem;
+            font-size: 0.75rem;
+            color: #a39a8e;
+            border-top: 1px solid #e8e2d9;
+            padding-top: 1.5rem;
+            text-align: center;
+        }
+
+        /* 响应式 */
+        @media (max-width: 500px) {
+            .page {
+                padding-top: 2rem;
+            }
+
+            .hero h1 {
+                font-size: 1.8rem;
+            }
+
+            .hero p {
+                max-width: 100%;
+                font-size: 0.98rem;
+            }
+
+            .features li {
+                font-size: 0.92rem;
+            }
+
+            .closing .link-sentence {
+                padding: 0.8rem 1rem;
+            }
+        }
+
+        @media (max-width: 380px) {
+            body {
+                padding: 0 0.8rem 3rem;
+            }
+
+            .hero h1 {
+                font-size: 1.6rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="page">
+        <!-- hero 开场短句 -->
+        <div class="hero">
+            <div class="overline">· 故事的开端 ·</div>
+            <h1>牌起牌落之间<br>总有一刻叫「胡了」</h1>
+            <p>不是每一局都能等到那张牌，但每一局都值得认真对待。</p>
+        </div>
+
+        <!-- 承接段落 —— 从游戏主题展开 -->
+        <div class="intro">
+            <p>
+                在熟悉又陌生的牌桌上，节奏时快时慢。有人喜欢听牌前的沉吟，有人享受摸到关键张时指尖的微热。 
+                <strong>麻将胡了</strong> 这短短四个字，背后是无数场牌局的起承转合——是等待、是判断、也是运气与经验的交汇。
+            </p>
+            <p>
+                我们常常在牌型逐渐整齐时感到一种隐约的期待，既希望下一轮就能达成，又必须沉住气观察对手的出牌。这种微妙的平衡，正是许多人在休闲时光里反复回来体验的原因。
+            </p>
+        </div>
+
+        <!-- 特点列表 —— 用故事感描述 -->
+        <div class="features">
+            <h2>牌局中常见的事</h2>
+            <ul>
+                <li>
+                    <span class="marker"></span>
+                    <span><strong>拆搭与保留</strong> —— 手里有对子，也有两面搭，拆哪一组往往决定了后续几巡的走向。</span>
+                </li>
+                <li>
+                    <span class="marker"></span>
+                    <span><strong>弃牌与防守</strong> —— 当某一张牌很可能点炮时，即使自己离听牌只差一步，也需要克制地改打安全张。</span>
+                </li>
+                <li>
+                    <span class="marker"></span>
+                    <span><strong>最后四张</strong> —— 牌墙渐薄，每家都变得谨慎，此时的一个碰牌或杠牌可能彻底改变场上的局面。</span>
+                </li>
+                <li>
+                    <span class="marker"></span>
+                    <span><strong>自摸的瞬间</strong> —— 摸到那张只存在于自己设想中的牌时，无论结果如何，心里都有一阵清晰的波动。</span>
+                </li>
+            </ul>
+        </div>
+
+        <!-- 温和结尾 + 链接自然嵌入句子 -->
+        <div class="closing">
+            <p>
+                牌局总是重复又新鲜，每一场都有不同的故事发生。如果你也熟悉那些安静思考、试探与推断的时刻，或许会喜欢 
+                <a href="https://home-ssl-mahjong.com">麻将胡了</a> 
+                所提供的氛围——没有夸张的喧闹，只有牌与牌之间的逻辑与呼吸。
+            </p>
+            <p>
+                我们并不鼓吹手气或必胜法，只是觉得在一局牌里，认真对待每一次出牌和选择，本身就是一种乐趣。无论是独自练习还是与朋友相约，那份专注与坦然才是长久陪伴的东西。
+            </p>
+            <div class="link-sentence">
+                · 如果你愿意，不妨抽空体验一下 <a href="https://home-ssl-mahjong.com">麻将胡了</a>，也许能在牌型整理与取舍之间，找到属于自己的节奏。
+            </div>
+        </div>
+
+        <div class="footnote">
+            — 故事无关输赢，只关乎过程 —
+        </div>
+    </div>
+</body>
+</html>
